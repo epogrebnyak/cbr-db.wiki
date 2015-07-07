@@ -43,9 +43,9 @@ Private data from local files
 
 | Stage              | Location             | Private form           
 |--------------------|----------------------|------------------------
-| Source files       | Text form            | ```f101\_09.txt```         
-| Intermediate files | CSV file             | ```bulk\_f101veb.2014-09-01``` 
-| Raw database       | Bulk tables          | ```bulk\_f101veb```          
+| Source files       | Text form            | ```f101_09.txt```         
+| Intermediate files | CSV file             | ```bulk_f101veb.2014-09-01``` 
+| Raw database       | Bulk tables          | ```bulk_f101veb```          
 |                    | Views on bulk tables | ```f101_part_f101veb```     
 |                    | Final form           | ```f101```  
 
