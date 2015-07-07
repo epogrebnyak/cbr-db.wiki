@@ -35,7 +35,17 @@ Public data at web site
 | **IV**      | -            | **IV**     | int 
 | **IITG**    | **ITOGO**    | **ITOGO**  | int 
 
+Private data from local files
+-----------------------------
+- Scripts also allow to import locally saved text from files into database.
+- From such a file a standard CSV dump is created. From this stage on the flow of data is same as with public files (loaded to bulk tables in raw database, added to ```f101``` using a view)
+- Fields are the same as in final table above.
 
-
-
+| Stage              | Location             | Private form           
+|--------------------|----------------------|------------------------
+| Source files       | Text form            | ```f101\_09.txt```         
+| Intermediate files | CSV file             | ```bulk\_f101veb.2014-09-01``` 
+| Raw database       | Bulk tables          | ```bulk\_f101veb```          
+|                    | Views on bulk tables | ```f101_part_f101veb```     
+|                    | Final form           | ```f101```  
 
