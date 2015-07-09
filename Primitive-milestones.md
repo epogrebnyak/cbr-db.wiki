@@ -26,7 +26,7 @@ python bankform.py migrate dataset 101
 python bankform.py make balance
 python bankform.py report balance 
 ```
-Status: completed on a local machine, not tested on remote.
+Status: completed on a local machine. Fails on a remote.
 
 Milestone 3:
 ------------
@@ -36,4 +36,4 @@ Adds ```output/output.xlsx``` by running:
 python bankform.py report balance --xls
 ```
 
-Status: completed on a local machine, not tested on remote.
+Status: completed on a local machine. Not tested on a remote.
