@@ -1,4 +1,4 @@
-For testing purposes below are two minimum (primitive) requirements. These milestones do not cover verified contents of files or more advanced functions. Their execution satisfies a condition the program has at least some output. 
+For testing purposes below are minimum (primitive) milestones. These milestones do not verify contents of files or more advanced functions. Their execution just indicates the program runs completely and has at least some output. 
 
 Milestone 1: "Raw database output"
 ----------------------------------
