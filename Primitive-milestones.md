@@ -15,7 +15,7 @@ python bankform.py save dataset 101
 
 Milestone 2: "Final database output"
 ------------------------------------
-Must obtain three tmp_output_*.txt files in  ```output``` by executing code above and:
+Must obtain three non-empty ```tmp_output_*.txt``` files in  ```output``` by executing code above and:
 
 ```
 python bankform.py import alloc
