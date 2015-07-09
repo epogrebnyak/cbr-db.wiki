@@ -11,10 +11,12 @@ python bankform.py make csv   101 2015-06
 python bankform.py import csv 101 2015-06
 python bankform.py make dataset 101 2015
 python bankform.py save dataset 101
+```
 
 Milestone 2:
 ------------
 Must obtain more files in  ```output``` by executing code above and:
+
 ```
 python bankform.py migrate dataset 101
 python bankform.py make   balance
