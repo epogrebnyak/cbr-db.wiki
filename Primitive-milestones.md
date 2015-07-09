@@ -21,6 +21,7 @@ Must obtain three non-empty ```tmp_output_*.txt``` files in  ```output``` by exe
 python bankform.py import alloc
 python bankform.py migrate dataset 101
 python bankform.py make balance
+python bankform.py report balance 
 ```
 
 Milestone 3:
