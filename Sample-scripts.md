@@ -1,4 +1,3 @@
-## Sample scripts
 The script below will download data and produce final balance sheet report for Jan 1, 2015 for reporting form 101. The final report files will be located in 'output' folder.
 
 ```
