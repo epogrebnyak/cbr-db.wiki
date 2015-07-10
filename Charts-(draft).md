@@ -30,7 +30,7 @@ bulk tables --(5)--> views on bulk tables  --(6)--> final dataset
                List of dates and banks 
                to include in final dataset
 ```
-5\. truncate bulk tables (by 'regn' and 'dt')
+5\. truncate bulk tables (by 'regn' and 'dt')  
 6\. create final dataset 
 
 ### Final data transformation (7)
