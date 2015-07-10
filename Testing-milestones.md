@@ -32,8 +32,8 @@ python bankform.py report balance
 ```
 Status: completed on a local machine. Fails on a remote.
 
-Milestone 3:
-------------
+Milestone 3: "Excel file output"
+--------------------------------
 
 Expected result: non-empty ```output/output.xlsx```
 
