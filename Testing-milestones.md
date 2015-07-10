@@ -2,9 +2,7 @@ For testing purposes below are minimum (primitive) milestones. These milestones 
 
 Milestone 1: "Raw database output"
 ----------------------------------
-Expected result:
-
-Non-empty ```output/f101.sql``` 
+Expected result: non-empty ```output/f101.sql``` 
 
 Script 1:
 ```
@@ -22,9 +20,7 @@ Status: completed. Runs locally and on a remote server.
 Milestone 2: "Final database output"
 ------------------------------------
 
-Expected result:
-
-Three non-empty files ```output/tmp_output_*.txt```  
+Expected result: three non-empty files ```output/tmp_output_*.txt```  
 
 Script 2 (run after script 1):
 ```
@@ -39,9 +35,7 @@ Status: completed on a local machine. Fails on a remote.
 Milestone 3:
 ------------
 
-Expected result:
-
-Non-empty ```output/output.xlsx```
+Expected result: non-empty ```output/output.xlsx```
 
 Script 3 (run after script 1 and 2):
 ```
