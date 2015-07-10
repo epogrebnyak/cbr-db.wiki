@@ -1,8 +1,12 @@
-For testing purposes below are minimum (primitive) milestones. These milestones do not verify contents of files or more advanced functions. Their execution just indicates the program runs completely and has at least some output. 
+For testing purposes below are minimum (primitive) milestones. These milestones do not verify contents of files or any advanced functions. Their execution just indicates the program runs completely and produces  output files. 
 
 Milestone 1: "Raw database output"
 ----------------------------------
-Must obtain non-empty ```output/f101.sql``` by executing:
+Expected result:
+
+Non-empty ```output/f101.sql``` 
+
+Script 1:
 ```
 python bankform.py reset database     
 python bankform.py download   101 2015-06
@@ -17,8 +21,12 @@ Status: completed. Runs locally and on a remote server.
 
 Milestone 2: "Final database output"
 ------------------------------------
-Must obtain three non-empty ```tmp_output_*.txt``` files in  ```output``` by executing code above and:
 
+Expected result:
+
+Three non-empty files ```output/tmp_output_*.txt```  
+
+Script 2 (run after script 1):
 ```
 python bankform.py import alloc
 python bankform.py import table
@@ -30,8 +38,12 @@ Status: completed on a local machine. Fails on a remote.
 
 Milestone 3:
 ------------
-Adds ```output/output.xlsx``` by running:
 
+Expected result:
+
+Non-empty ```output/output.xlsx```
+
+Script 3 (run after script 1 and 2):
 ```
 python bankform.py report balance --xls
 ```
