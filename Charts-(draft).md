@@ -2,13 +2,12 @@
 ```
 Files     Database
 DBF   ->  f101  ->  balance
-          f102  ->  p_and_l*
+          f102  ->  p_and_l (not impleneted)
 
 Steps:
 (1-4)     (5-6)     (7)
 
 ```
-\* not impleneted
 
 ### Data extraction (1-4)
 ```
@@ -42,6 +41,6 @@ final dataset  ----------(7)-------> aggregated report
 data)                     |  
                  aggregation algorithm
 ```
-
+7. Aggregate account-level data into reports
 
 
