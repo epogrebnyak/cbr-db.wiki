@@ -2,7 +2,7 @@ Milestones below do not verify contents of produced files or any advanced functi
 
 Milestone 1: "Raw database output"
 ----------------------------------
-**Expected result: **non-empty ```output/f101.sql``` 
+**Expected result:** non-empty ```output/f101.sql``` 
 
 **Script 1:**
 ```
