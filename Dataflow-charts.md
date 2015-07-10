@@ -11,9 +11,8 @@ Steps:
 
 ### Data extraction (1-4)
 ```                                                        
-www.cbr.ru -(1)-> zip/rar files -(2)-> DBF               
-                                       DBF -(3)-> CSV        Raw database:
-                                                  CSV -(4)-> bulk tables 
+                  Files:                                     Raw database:
+www.cbr.ru -(1)-> zip/rar files -(2)-> DBF -(3)-> CSV -(4)-> bulk tables 
 ```
 1. file download
 2. unpack archives
@@ -36,10 +35,9 @@ bulk tables --(5)--> views on bulk tables  --(6)--> final dataset
 ```
 Final database:
 final dataset  ----------(7)-------> aggregated report
-(account-level            |          (balance sheet and P&L items)
+(account-level            ^          (balance sheet and P&L items)
 data)                     |  
-                 aggregation algorithm
+                        Aggregation algorithm
 ```
 7\. Aggregate account-level data into reports
-
 
