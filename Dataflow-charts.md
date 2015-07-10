@@ -13,6 +13,7 @@ Steps:
                   Files:                                     Raw database:
 
 www.cbr.ru -(1)-> zip/rar files -(2)-> DBF -(3)-> CSV -(4)-> bulk tables 
+
 ```
 1. file download
 2. unpack archives
@@ -40,10 +41,11 @@ Not shown:
 ```
 Final database:
 
-final dataset  ----------(7)-------> aggregated report
-(account-level            ^          (balance sheet and P&L items)
-data)                     |  
+final dataset  --------(7)-------> aggregated report
+(account-level          ^          (balance sheet and P&L items)
+data)                   |  
                         Aggregation algorithm
+
 ```
 7\. Aggregate account-level data into reports
 
