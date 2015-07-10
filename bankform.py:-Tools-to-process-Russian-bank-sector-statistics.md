@@ -10,7 +10,7 @@ Archived DBF files at Bank of Russia web site contain detailed monthly and quart
 
 [cbr-forms]: http://www.cbr.ru/credit/forms.asp
 
-## Data flow 
+## Data organisation
 
 - Original archived DBF files are stored at [Bank of Russia website][cbr-forms]
 - Download these ZIP/RAR files, unpack to get local DBF files
@@ -19,7 +19,10 @@ Archived DBF files at Bank of Russia web site contain detailed monthly and quart
 - Truncate dataset and migrate it to "final use" database (smaller in size, just a few banks)
 - Create output reports and write reports as CSV or XLSX files
 
-See [Dataflow-charts](https://github.com/epogrebnyak/cbr-db/wiki/Dataflow-charts) for illustration. 
+See also:
+- [Basic idea explained](https://github.com/epogrebnyak/cbr-db/wiki/Basic-idea-explained)
+- [Dataflow charts](https://github.com/epogrebnyak/cbr-db/wiki/Dataflow-charts)  
+- [Data structures](https://github.com/epogrebnyak/cbr-db/wiki/Data-structures)
 
 ## Interface
 
