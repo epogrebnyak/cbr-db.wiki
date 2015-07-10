@@ -1,12 +1,10 @@
 ## Basic data flow
 ```
-Files       Database 
-========    ===============================
-  DBF  ----->  'f101'  --->  'balance'
-               'f102'  --->  (not impleneted)                             
-========    ================================
+Files:       Database 
+DBF  ----->  'f101'  --->  'balance'
+             'f102'  --->  (not impleneted)                             
 Steps:
-(1-4)          (5-6)         (7)
+(1-4)        (5-6)         (7)
 ```
 
 ### Data extraction (1-4)
