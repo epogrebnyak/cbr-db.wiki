@@ -39,7 +39,7 @@ Not shown:
 
 ### Final data transformation (7)
 ```
-Final database:                                               Files:
+Final database:                                   Files:
 
 final dataset --(7)--> aggregated report --(8)--> CSV or XLSX files
 (account-        ^     (balance sheet             (eg 'tmp_itogo_*.csv',
