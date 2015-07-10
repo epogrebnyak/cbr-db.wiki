@@ -10,7 +10,7 @@ Steps:
 
 ### Data extraction (1-4)
 ```                                                        
-                    Files:                                     Raw database:
+Internet:           Files:                                     Raw database:
 
 www.cbr.ru --(1)--> zip/rar --(2)--> DBF --(3)--> CSV --(4)--> bulk tables 
 
