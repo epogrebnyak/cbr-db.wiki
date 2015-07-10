@@ -1,4 +1,4 @@
-Milestones below do not verify contents of prodiced files or any advanced functions. Their execution just indicates the program runs completely and produces some  output files to be analysed later. 
+Milestones below do not verify contents of produced files or any advanced functions. Their execution just indicates the program runs completely and produces some output files to be analysed later. 
 
 Milestone 1: "Raw database output"
 ----------------------------------
