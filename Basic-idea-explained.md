@@ -40,5 +40,8 @@ more concise representation of balance sheet. This concludes data transformation
 Similar logic applies to form 102. 
 
 
+Se also <https://github.com/epogrebnyak/cbr-db/wiki/Dataflow-charts>
+
+
 
  
