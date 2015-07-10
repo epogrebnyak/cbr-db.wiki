@@ -2,7 +2,9 @@
 # Tools to process Russian bank sector statistics 
 -->
 
-**bankform.py** allows to import bank sector statistics stored as archived DBF files at [Bank of Russia website][cbr-forms] ("public data") to a local MySQL database, aggregate data into reports and save these reports in csv or xlsx format. The script can also import statistics stored locally in text form files ("private data"). 
+**bankform.py** allows to import bank sector statistics stored as archived DBF files at [Bank of Russia website][cbr-forms] ("public data") to a local MySQL database, aggregate data into reports and save these reports in csv or xlsx format. The script can also import statistics stored locally in text form files ("private data").
+
+## Original data 
 
 Archived DBF files at Bank of Russia web site contain detailed monthly and quarterly bank reporting forms as well as reporting form descriptions and bank names. URL: [http://www.cbr.ru/credit/forms.asp][cbr-forms] 
 
@@ -15,7 +17,9 @@ Archived DBF files at Bank of Russia web site contain detailed monthly and quart
 - Convert DBF files to CSV 
 - Import CSV files to "raw data" database (large in size, contains all dates and banks)
 - Truncate dataset and migrate it to "final use" database (smaller in size, just a few banks)
-- Create output reports and write reports to CSV or XLSX files
+- Create output reports and write reports as CSV or XLSX files
+
+See [Dataflow-charts](https://github.com/epogrebnyak/cbr-db/wiki/Dataflow-charts) for illustration. 
 
 ## Interface
 
