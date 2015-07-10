@@ -1,8 +1,9 @@
 ## Basic data flow
 ```
-Files     Database
+Files     Database tables
 DBF   ->  f101  ->  balance
           f102  ->  p_and_l (not impleneted)
+                    other report tables
 
 Steps:
 (1-4)     (5-6)     (7)
@@ -10,8 +11,7 @@ Steps:
 ```
 
 ### Data extraction (1-4)
-```
-                                                        
+```                                                        
 www.cbr.ru -(1)-> zip/rar files -(2)-> DBF               
                                        DBF -(3)-> CSV        Raw database:
                                                   CSV -(4)-> bulk tables 
@@ -30,8 +30,8 @@ bulk tables --(5)--> views on bulk tables  --(6)--> final dataset
                List of dates and banks 
                to include in final dataset
 ```
-5. truncate bulk tables (by 'regn' and 'dt')
-6. create final dataset 
+5\. truncate bulk tables (by 'regn' and 'dt')
+6\. create final dataset 
 
 ### Final data transformation (7)
 ```
@@ -41,6 +41,6 @@ final dataset  ----------(7)-------> aggregated report
 data)                     |  
                  aggregation algorithm
 ```
-7. Aggregate account-level data into reports
+7\. Aggregate account-level data into reports
 
 
