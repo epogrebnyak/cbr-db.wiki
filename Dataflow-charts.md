@@ -1,11 +1,11 @@
 ## Basic data flow
 ```
-Files:       Database:
+Files:       Database:                           Files:       
  
-DBF  ----->  'f101'  --->  'balance'
+DBF  ----->  'f101'  --->  'balance'        ---> 'tmp_itogo_*.csv', 'output.xlsx'   
              'f102'  --->  (not impleneted)                             
 Steps:
-(1-4)        (5-6)         (7)
+(1-4)        (5-6)         (7)                   (8)
 ```
 
 ### Data extraction (1-4)
@@ -39,13 +39,14 @@ Not shown:
 
 ### Final data transformation (7)
 ```
-Final database:
+Final database:                                               Files:
 
-final dataset  --------(7)-------> aggregated report
-(account-level          ^          (balance sheet and P&L items)
-data)                   |  
-                        Aggregation algorithm
+final dataset  ------(7)-----> aggregated report -----(8)----> CSV or XLSX files
+(account-level        ^        (balance sheet                  (e.g. 'tmp_itogo_*.csv', 
+data)                 |         and P&L items)                  'output.xlsx')
+                      |
+                      Aggregation algorithm
 
 ```
 7\. Aggregate account-level data into reports
-
+8\. Dump reports to files
