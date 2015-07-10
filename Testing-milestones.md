@@ -22,7 +22,7 @@ Milestone 2: "Final database output"
 
 **Expected result:** three non-empty files ```output/tmp_output_*.txt```  
 
-**Script 2 **(run after script 1):
+**Script 2** (run after script 1):
 ```
 python bankform.py import alloc
 python bankform.py import table
@@ -35,11 +35,11 @@ python bankform.py report balance
 Milestone 3: "Excel file output"
 --------------------------------
 
-Expected result: non-empty ```output/output.xlsx```
+**Expected result:** non-empty ```output/output.xlsx```
 
-**Script 3 **(run after script 1 and 2):
+**Script 3** (run after script 1 and 2):
 ```
 python bankform.py report balance --xls
 ```
 
-**Status: **completed on a local machine. Not tested on a remote.
+**Status:** completed on a local machine. Not tested on a remote.
