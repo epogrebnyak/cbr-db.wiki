@@ -1,13 +1,12 @@
 ## Basic data flow
 ```
-Files       Database tables
-DBF   --->  f101  --->  balance
-            f102  --->  p_and_l (not impleneted)
-                        other report tables
-
+Files       Database 
+========    ===============================
+  DBF  ----->  'f101'  --->  'balance'
+               'f102'  --->  (not impleneted)                             
+========    ================================
 Steps:
-(1-4)       (5-6)       (7)
-
+(1-4)          (5-6)         (7)
 ```
 
 ### Data extraction (1-4)
