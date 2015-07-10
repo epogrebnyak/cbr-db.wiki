@@ -41,11 +41,11 @@ Not shown:
 ```
 Final database:                                               Files:
 
-final dataset  ---(7)---> aggregated report ---(8)---> CSV or XLSX files
-(account-level     ^        (balance sheet             (e.g. 'tmp_itogo_*.csv',
-data)              |         and P&L items)                   'output.xlsx')
-                   |
-                   Aggregation algorithm
+final dataset ---(7)---> aggregated report ---(8)---> CSV or XLSX files
+(account-level    ^        (balance sheet             (e.g. 'tmp_itogo_*.csv',
+data)             |         and P&L items)                  'output.xlsx')
+                  |
+                  Aggregation algorithm
 
 ```
 7\. Aggregate account-level data into reports
