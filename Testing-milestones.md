@@ -1,4 +1,4 @@
-For testing purposes below are minimum (primitive) milestones. These milestones do not verify contents of files or any advanced functions. Their execution just indicates the program runs completely and produces  output files. 
+Milestones below do not verify contents of prodiced files or any advanced functions. Their execution just indicates the program runs completely and produces some  output files to be analysed later. 
 
 Milestone 1: "Raw database output"
 ----------------------------------
