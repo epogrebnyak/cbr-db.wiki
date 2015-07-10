@@ -2,8 +2,8 @@
 ```
 Files:       Database:                       Files:       
  
-DBF  ---->  'f101'  --->  'balance'     ---> 'tmp_itogo_*.csv', 
-            'f102'  --->  (not impleneted)   'output.xlsx'                            
+DBF  ---->  'f101'  --->  'balance'     ---> 'tmp_itogo_*.csv',
+            'f102'  --->  (not impleneted)   'output.xlsx'
 Steps:
 (1-4)       (5-6)         (7)                (8)
 ```
@@ -42,7 +42,7 @@ Not shown:
 Final database:                                               Files:
 
 final dataset  ---(7)---> aggregated report ---(8)---> CSV or XLSX files
-(account-level     ^        (balance sheet             (e.g. 'tmp_itogo_*.csv', 
+(account-level     ^        (balance sheet             (e.g. 'tmp_itogo_*.csv',
 data)              |         and P&L items)                   'output.xlsx')
                    |
                    Aggregation algorithm
