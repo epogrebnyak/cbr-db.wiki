@@ -31,6 +31,10 @@ bulk tables --(5)--> views on bulk tables  --(6)--> final dataset
 5\. truncate bulk tables (by 'regn' and 'dt')  
 6\. create final dataset 
 
+Not shown:
+
+- Final dataset is migrated from raw to final database.
+
 ### Final data transformation (7)
 ```
 Final database:
