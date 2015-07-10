@@ -1,10 +1,11 @@
-Main purpose of this script is to aggregate detailed bank information into more concise 
-representation of balance sheet and profit and loss (P/L) statement. It makes data published by central bank more 
+Main purpose of bankform.py is to makes bank sector data published by central bank more 
 accessible for analysis and interpretation. 
+
+We download available information from Bank for Russia web site, store it locally in a database and aggregate this data into more concise representation of balance sheet and profit and loss (P/L) statement. 
 
 In other terms:
 - we obtain time series on banks brutto-balance and P/L items (data extraction)
-- by running aggregation algorithm we create time series on netto-balance items and concise P/L statement
+- we run aggregation algorithm to create time series on netto-balance items and concise P/L statement
 (data transformation)
 
 Core algorithm
@@ -37,10 +38,7 @@ Each bank balance sheet has up to 1125 conto's and about 75 line's. By moving fr
 more concise representation of balance sheet. This concludes data transformation task for form 101. 
 
 Similar logic applies to form 102. 
-  
-Details outside core algorightm
--------------------------------
-- \*\*\*\*
+
 
 
  
