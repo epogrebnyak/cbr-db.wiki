@@ -52,13 +52,14 @@ May import date of the file into database
 - import csv results in warnings on windows after commit 817c31a7bd82bfd96cd79b7717179ce7b6afb878,
   buth without those changes the import does not works on linux.
   
-  database.py
+database.py
 -----------
+
+database.py may has too many responsibilities, as the most command line invocations are handled by it.
+
 Init:
 ```
     bankform.py reset   database [raw | final]
-    bankform.py import plan <form>
-    bankform.py import bank
 ```
 
 Raw database:   
@@ -70,6 +71,11 @@ Raw database:
 ```
 
 Final database:
+```
+    bankform.py import plan <form>
+    bankform.py import bank
+```
+
 ```
     bankform.py import alloc
     bankform.py import tables
