@@ -4,7 +4,7 @@ accessible for analysis and interpretation.
 We download available information from Bank for Russia web site, store it locally in a database and aggregate this data into more concise representation of balance sheet and profit and loss (P/L) statement. 
 
 In other terms:
-- we obtain time series on banks brutto-balance and P/L items (data extraction)
+- we obtain time series on banks brutto-balance and detailed P/L items (data extraction)
 - we run aggregation algorithm to create time series on netto-balance items and concise P/L statement
 (data transformation)
 
