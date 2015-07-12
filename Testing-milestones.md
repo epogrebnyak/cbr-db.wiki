@@ -1,5 +1,7 @@
 Milestones below do not verify contents of produced files or any advanced functions. Their execution just indicates the program runs completely and produces some output files to be analysed later. 
 
+Full script: [test-one-date-101.bat](https://github.com/epogrebnyak/cbr-db/blob/master/py3/script/test-one-date-101.bat)
+
 Milestone 1: "Raw database output"
 ----------------------------------
 **Expected result:** non-empty ```output/f101.sql``` 
