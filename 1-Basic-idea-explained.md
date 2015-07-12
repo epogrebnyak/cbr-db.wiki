@@ -14,11 +14,11 @@ Core algorithm
 Imagine we work just with form 101 that has balance sheet information. 
 
 ### Data extraction
-From DBF files we obtain table ```f101```. It holds brushed-up information contained in monthly DBF files. 
+From DBF files we obtain table ```f101```. It holds information contained in monthly DBF files. 
 Principal fields in ```f101``` are:
 - dt (reporting date)
 - regn (bank id - registration number)
-- *conto* (account id)
+- conto (account id)
 - itogo (account value)
 Other fields are supplementary. 
 
@@ -31,11 +31,11 @@ It takes data table ```f101``` and aggregation table ```alloc``` to produce repo
 ```balance``` has following principal fields:
 - dt
 - regn
-- *line* (balance sheet item id)
+- line (balance sheet item id)
 - itogo (balance sheet item value)
 
 Each bank balance sheet has up to 1125 conto's and about 75 line's. By moving from ```conto``` (in 'f101') to ```lines``` (in 'balance') we produce a 
-more concise representation of balance sheet. This concludes data transformation task for form 101. 
+more concise representation of balance sheet. 
 
 Similar logic applies to form 102. 
 
