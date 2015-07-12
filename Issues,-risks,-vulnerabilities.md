@@ -146,6 +146,8 @@ cli_dates.py
 
 - minor issue: 'allows future dates in form 102 and crashes on a future date in 101.'
 
+- bankform.py make dataset <form> - if start date not supplied, doe not set it to bottom date
+
 
 pandas interface
 ----------------
