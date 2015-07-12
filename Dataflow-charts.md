@@ -45,6 +45,8 @@ final dataset --(7)--> aggregated report --(8)--> CSV or XLSX files
 (account-        ^     (balance sheet             (eg 'tmp_itogo_*.csv',
 level data)      |      and P&L items)                'output.xlsx')
                  |
+                 |                       -(...)-> Other uses of data
+                 |
                  Aggregation algorithm
 
 ```
