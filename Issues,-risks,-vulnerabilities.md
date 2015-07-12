@@ -1,3 +1,10 @@
+Workflow on this file:
+- list something that troubles your mind in appropriate section of this file
+- formulate a plan for solution (e.g. split to several tasks, write a support documentation file)
+- list an 'issue' on github
+- when solved/droped move to bottom of list
+- upon version change delete solved issues from this file
+
 general
 --------
 
@@ -12,6 +19,8 @@ general
 - tests for data integrity not invoked
 
 - no deployment notes
+
+- need remove *'www' naming*
 
 - not todo: no license specified
 
@@ -57,7 +66,7 @@ May import date of the file into database
 database.py
 -----------
 
-database.py may has too many responsibilities, as the most command line invocations are handled by it.
+database.py may has too many responsibilities, as the most command line invocations are handled by it
 
 Init:
 ```
