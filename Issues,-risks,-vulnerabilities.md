@@ -5,13 +5,15 @@ general
 
 - weak final use case of data, not provided 
 
-- too slow: sql make_balance(), 
+- too slow: ```make dataset``` command, sql make_balance()
 
-- no aggregation (final table, e.g. 'p_and_l') of form 102 
+- form 102: no aggregation (final table, e.g. 'p_and_l') 
 
 - tests for data integrity not invoked
 
 - no deployment notes
+
+- not todo: no license specified
 
 - solved: some linux distributions have 'python' pointing to 'Python 2', while others
   have it pointing to 'Python 3'. Better default to using 'python3' on Linux, and
