@@ -40,4 +40,4 @@ Creation of ```balance``` concludes data transformation task for form 101.
 
 Similar logic applies to form 102. 
 
-See also <https://github.com/epogrebnyak/cbr-db/wiki/Dataflow-charts> for details about implementation.
+See also <https://github.com/epogrebnyak/cbr-db/wiki/1-Dataflow-charts> for details about implementation.
