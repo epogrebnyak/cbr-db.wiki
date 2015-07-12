@@ -3,13 +3,11 @@ general
 
 - do not like parts of the code style (naming, datastructures, similar things doen differently) - must inspect by file.
 
-- not todo: on import table checksums not checked by design 
-
 - weak final use case of data, not provided 
 
 - too slow: sql make_balance(), 
 
-- no aggregation of form 102 yet
+- no aggregation (final table, e.g. 'p_and_l') of form 102 
 
 - tests for data integrity not invoked
 
@@ -18,6 +16,8 @@ general
 - solved: some linux distributions have 'python' pointing to 'Python 2', while others
   have it pointing to 'Python 3'. Better default to using 'python3' on Linux, and
   'python' on Windows. Solved in baf.sh/baf.bat
+
+- not todo: on import table checksums not checked by design 
 
 milestones
 ----------
@@ -137,4 +137,4 @@ cli_dates.py
 
 pandas interface
 ----------------
-- code not optimised
+- code not fully optimised
