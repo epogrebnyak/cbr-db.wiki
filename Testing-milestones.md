@@ -7,10 +7,10 @@ Milestone 1: "Raw database output"
 **Script 1:**
 ```
 python bankform.py reset database     
-python bankform.py download     101 2015-06
-python bankform.py unpack       101 2015-06
-python bankform.py make csv     101 2015-06
-python bankform.py import csv   101 2015-06
+python bankform.py download     101 2015-01
+python bankform.py unpack       101 2015-01
+python bankform.py make csv     101 2015-01
+python bankform.py import csv   101 2015-01
 python bankform.py make dataset 101 2015
 python bankform.py save dataset 101
 ```
