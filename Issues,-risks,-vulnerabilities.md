@@ -3,7 +3,8 @@ Workflow on this file:
 - formulate a plan for solution (e.g. split to several tasks, write a support documentation file)
 - list an 'issue' on github
 - when solved/droped move to bottom of list
-- upon version change delete solved issues from this file
+- upon version change delete or comment out solved issues from this file
+- may use timestamps
 
 general
 --------
