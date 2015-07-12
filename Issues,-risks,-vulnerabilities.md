@@ -18,6 +18,7 @@ general
 
 - tests for data integrity not invoked
 
+- no deployment notes
 
 milestones
 ----------
