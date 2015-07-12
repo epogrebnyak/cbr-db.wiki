@@ -24,8 +24,7 @@ Other fields are supplementary.
 ```f101``` is account-level information about banks balance sheet. Creation of ```f101``` concludes data extraction task for form 101.
 
 ### Data transformation 
-As for data transformation we aggregate accounts in balance sheet lines. We do it by running ```make_balance()```
-It takes data table ```f101``` and aggregation table ```alloc``` to produce report table ```balance```. 
+On  data transformation stage we aggregate balance sheet accounts to balance sheet lines. We do it by running ```make_balance()``` procedure. It takes data table ```f101``` and aggregation table ```alloc``` to produce report table ```balance```. 
 
 ```balance``` has following principal fields:
 - dt
@@ -36,11 +35,8 @@ It takes data table ```f101``` and aggregation table ```alloc``` to produce repo
 Each bank balance sheet has up to 1125 conto's and about 75 line's. By moving from ```conto``` (in 'f101') to ```lines``` (in 'balance') we produce a 
 more concise representation of balance sheet. 
 
+Creation of ```balance``` concludes data transformation task for form 101.
+
 Similar logic applies to form 102. 
 
-
-See also <https://github.com/epogrebnyak/cbr-db/wiki/Dataflow-charts>
-
-
-
- 
+See also <https://github.com/epogrebnyak/cbr-db/wiki/Dataflow-charts> for details about implementation.
