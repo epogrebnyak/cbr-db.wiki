@@ -19,6 +19,7 @@ From monthly DBF files we obtain table ```f101```. Principal fields in ```f101``
 - regn (bank id - registration number)
 - conto (account id)
 - itogo (account value)
+
 Other fields are supplementary. 
 
 ```f101``` is account-level information about banks balance sheet. Creation of ```f101``` concludes data extraction task for form 101.
