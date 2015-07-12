@@ -5,11 +5,6 @@ general
 
 - not todo: on import table checksums not checked by design 
 
-- some linux distributions have 'python' pointing to 'Python 2', while others
-  have it pointing to 'Python 3'. Better default to using 'python3' on Linux, and
-  'python' on Windows.  
-  EP: Can be solved in baf.sh/baf.bat
-
 - weak final use case of data, not provided 
 
 - too slow: sql make_balance(), 
@@ -19,6 +14,10 @@ general
 - tests for data integrity not invoked
 
 - no deployment notes
+
+- solved: some linux distributions have 'python' pointing to 'Python 2', while others
+  have it pointing to 'Python 3'. Better default to using 'python3' on Linux, and
+  'python' on Windows. Solved in baf.sh/baf.bat
 
 milestones
 ----------
