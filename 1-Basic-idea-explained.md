@@ -14,8 +14,7 @@ Core algorithm
 Imagine we work just with form 101 that has balance sheet information. 
 
 ### Data extraction
-From DBF files we obtain table ```f101```. It holds information contained in monthly DBF files. 
-Principal fields in ```f101``` are:
+From monthly DBF files we obtain table ```f101```. Principal fields in ```f101``` are:
 - dt (reporting date)
 - regn (bank id - registration number)
 - conto (account id)
