@@ -1,6 +1,3 @@
-bankform.py - list of vulnerabilities
---------------------------------------
-
 general
 --------
 
