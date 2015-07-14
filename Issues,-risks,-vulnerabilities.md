@@ -148,6 +148,11 @@ cli_dates.py
 
 - bankform.py make dataset <form> - if start date not supplied, doe not set it to bottom date
 
+date_engine.py
+--------------
+
+-   https://github.com/epogrebnyak/cbr-db/issues/31 date2quarter()
+
 
 pandas interface
 ----------------
