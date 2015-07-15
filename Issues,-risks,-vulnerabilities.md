@@ -6,30 +6,29 @@ Workflow on this file:
 - upon version change delete or comment out solved issues from this file
 - may use timestamps
 
+bankform.py - list of vulnerabilities
+--------------------------------------
+
 general
 --------
 
 - do not like parts of the code style (naming, datastructures, similar things doen differently) - must inspect by file.
 
+- not todo: on import table checksums not checked by design 
+
+- some linux distributions have 'python' pointing to 'Python 2', while others
+  have it pointing to 'Python 3'. Better default to using 'python3' on Linux, and
+  'python' on Windows.  
+  EP: Can be solved in baf.sh/baf.bat
+
 - weak final use case of data, not provided 
 
-- too slow: ```make dataset``` command, sql make_balance()
+- too slow: sql make_balance(), 
 
-- form 102: no aggregation (final table, e.g. 'p_and_l') 
+- no aggregation of form 102 yet
 
 - tests for data integrity not invoked
 
-- no deployment notes
-
-- need remove *'www' naming*
-
-- not todo: no license specified
-
-- solved: some linux distributions have 'python' pointing to 'Python 2', while others
-  have it pointing to 'Python 3'. Better default to using 'python3' on Linux, and
-  'python' on Windows. Solved in baf.sh/baf.bat
-
-- not todo: on import table checksums not checked by design 
 
 milestones
 ----------
@@ -64,14 +63,13 @@ May import date of the file into database
 - import csv results in warnings on windows after commit 817c31a7bd82bfd96cd79b7717179ce7b6afb878,
   buth without those changes the import does not works on linux.
   
-database.py
+  database.py
 -----------
-
-database.py may has too many responsibilities, as the most command line invocations are handled by it
-
 Init:
 ```
     bankform.py reset   database [raw | final]
+    bankform.py import plan <form>
+    bankform.py import bank
 ```
 
 Raw database:   
@@ -83,11 +81,6 @@ Raw database:
 ```
 
 Final database:
-```
-    bankform.py import plan <form>
-    bankform.py import bank
-```
-
 ```
     bankform.py import alloc
     bankform.py import tables
@@ -146,14 +139,7 @@ cli_dates.py
 
 - minor issue: 'allows future dates in form 102 and crashes on a future date in 101.'
 
-- bankform.py make dataset <form> - if start date not supplied, doe not set it to bottom date
-
-date_engine.py
---------------
-
--   https://github.com/epogrebnyak/cbr-db/issues/31 date2quarter()
-
 
 pandas interface
 ----------------
-- code not fully optimised
+- code not optimised
