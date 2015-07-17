@@ -41,5 +41,8 @@ Testing
 
 Other keywords
 --------------
+
 - Jekyll, Pelikan
-- 
+- bashlibplot
+- http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-common-steps.html
+
