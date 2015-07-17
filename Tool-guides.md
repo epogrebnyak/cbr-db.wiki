@@ -46,3 +46,4 @@ Other keywords
 - bashlibplot
 - http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-common-steps.html
 - https://github.com/fitzgen/pycco
+- https://github.com/vinta/awesome-python
