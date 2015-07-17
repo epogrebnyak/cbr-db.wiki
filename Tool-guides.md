@@ -11,7 +11,7 @@ Workflow
    - feature requests
    - planned features
    - release/version management
-- [x] git-flow for git workflow
+- [x] [git-][git-flow] and [github-][github-flow] for workflow
 - [ ] py.test for unit testing
 - [ ] [tox][tox] for testing standardization
 - [x] Sphinx for auto-generated HTML documentation
@@ -19,9 +19,9 @@ Workflow
 - [x] ReadTheDocs for continuous documentation integration
 - [x] Cookiecutter to automate these steps when starting your next project
 
-[setuptools]...
 [tox]:https://tox.readthedocs.org
-[git-flow]:...
+[git-flow]:http://nvie.com/posts/a-successful-git-branching-model/
+[github-flow]:https://guides.github.com/introduction/flow/
 
 Automation
 ----------
@@ -36,10 +36,10 @@ Testing
 [Travis CI](http://docs.travis-ci.com/user/for-beginners/)
 
 [pytest](http://pytest.org/latest/) and [some usage](http://habrahabr.ru/company/yandex/blog/242795)
-
+[pytest]:http://pytest.org/latest/
 
 
 Other keywords
 --------------
 - Jekyll, Pelikan
-
+- 
