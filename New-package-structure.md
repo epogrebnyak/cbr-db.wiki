@@ -37,13 +37,13 @@ This wiki page describes planned changes for `cbr_db` package structure.
         commands.py          # API commands
                              # all high-level logic will be moved here
         cbr_datasource.py    # Abstracts url fetching and archive unpacking
-        csv.py               # Everything related to csv reading and writing
+        csvtools.py          # Everything related to csv reading and writing
         database             # Everything related to MySQL
             __inir__.py      # 
             api.py           # Database API (high-level functions)
             connection.py    # Wrappers (conn.py)
             process.py       # MySQL tools (mysqldump, mysqlimport)
-        dbf                  # Everything related to dbf reading
+        dbftools             # Everything related to dbf reading
             __init__.py      # Empty
             reader.py        # DBF reader (format-independent)
             formats.py       # Formats from global_ini.py
@@ -98,7 +98,7 @@ This wiki page describes planned changes for `cbr_db` package structure.
 
 6. `date_engine.py`
 
-    6.1. Move `isodate2timestamp` and `date2timestamp` to `dbf`
+    6.1. Move `isodate2timestamp` and `date2timestamp` to `dbftools`
 
     6.2. Move general-purpose datetime functions to `utils.dates`
 
@@ -109,13 +109,13 @@ This wiki page describes planned changes for `cbr_db` package structure.
 
     8.1. Move default DB credentials to `settings`
 
-    8.2. Move data formats to `dbf.formats`
+    8.2. Move data formats to `dbftools.formats`
 
 9. `make_csv.py`
 
-    9.1. Move DBF reading to `dbf.reader`
+    9.1. Move DBF reading to `dbftools.reader`
 
-    9.2. Move `dbf2csv` and `list_csv_filepaths_by_date` to `csv.py`
+    9.2. Move `dbf2csv` and `list_csv_filepaths_by_date` to `csvtools.py`
 
 10. `make_url.py`
 
