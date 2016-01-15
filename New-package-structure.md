@@ -56,7 +56,9 @@ This wiki page describes planned changes for `cbr_db` package structure.
             dates.py         # Date-related stuff from cli_dates.py
             unpack.py        # zip and rar support
         wrapper.py           # 
-        xlsx.py              # Excel-related functions
+        export               # Exporting files for the end user
+            __init__.py      # Empty
+            xlsx.py          # Excel-related functions
 
 ## Implementation details
 
