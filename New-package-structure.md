@@ -117,7 +117,9 @@ This wiki page describes planned changes for `cbr_db` package structure.
 
     9.1. Move DBF reading to `dbftools.reader`
 
-    9.2. Move `dbf2csv` and `list_csv_filepaths_by_date` to `csvtools.py`
+    9.2. Move `dbf2csv` to `csvtools.py`
+
+    9.3. Move `list_csv_filepaths_by_date` to `filesystem.py` and rename it `get_csv_files`
 
 10. `make_url.py`
 
